@@ -1,0 +1,93 @@
+{
+  "posts": [
+    {
+      "dia": "sabado",
+      "data": "2026-12-05",
+      "horario": "10:00",
+      "pilar": "comunidade",
+      "formato": "imagem",
+      "titulo": "Troca de Natal: combine a regra antes da venda.",
+      "legenda": "Comprou o presente aqui e a pessoa quer trocar. Você já sabe o que vai responder?\n\nDezembro é o mês das vendas e, logo depois, o das trocas. Na loja física, trocar um produto sem defeito não é obrigação prevista em lei. Mas, se a loja promete a troca (na etiqueta, na nota ou num cartaz), precisa cumprir o que prometeu.\n\nPor isso, vale decidir agora, antes do movimento:\n• qual é o prazo para pedir a troca;\n• onde essa regra fica escrita;\n• se ela vale também para peça em promoção.\n\nCombinar antes evita discussão no balcão e deixa o cliente mais seguro para comprar. Com defeito, a regra é outra: aí o Código de Defesa do Consumidor garante direitos ao cliente.\n\nNa dúvida, consulte o Procon do seu estado.\n\nComo funciona a troca na sua loja? Conta aqui embaixo.",
+      "hashtags": [
+        "#trocadepresente",
+        "#natalnovarejo",
+        "#lojaderoupas",
+        "#pequenovarejo",
+        "#lojistas"
+      ],
+      "artes": [
+        "sabado.png"
+      ],
+      "personagem": "lucia",
+      "tela": "",
+      "alertas": [
+        "Tema de direito do consumidor: conferido em orientações do Procon (Agência Brasil). Não apresentar como regra universal; a legenda manda consultar o Procon."
+      ]
+    },
+    {
+      "dia": "domingo",
+      "data": "2026-12-06",
+      "horario": "17:00",
+      "pilar": "planejamento",
+      "formato": "imagem",
+      "titulo": "A semana fica mais leve quando começa hoje.",
+      "legenda": "Domingo à noite e aquela sensação de que a semana já começa atrasada?\n\nDez minutos hoje costumam poupar correria amanhã. Pegue o caderno, a planilha ou o sistema que você usa e responda a quatro perguntas:\n\n1. Quais contas vencem até sexta? Boleto esquecido vira multa e juros.\n2. Quem precisa pagar você? Assim você sabe com que dinheiro pode contar.\n3. O que está acabando na prateleira? Melhor descobrir agora do que na hora da venda.\n4. Qual pedido precisa sair já? O fornecedor também leva alguns dias para entregar.\n\nCom essas respostas, a segunda começa com uma lista, e não com um susto.\n\nMande para aquele amigo que também passa o domingo pensando na loja.",
+      "hashtags": [
+        "#planejamentosemanal",
+        "#organizacaofinanceira",
+        "#rotinadoempreendedor",
+        "#mei",
+        "#pequenosnegocios"
+      ],
+      "artes": [
+        "domingo.png"
+      ],
+      "personagem": "carlos",
+      "tela": "",
+      "alertas": []
+    }
+  ],
+  "stories": [
+    {
+      "dia": "sabado",
+      "horario": "09:30",
+      "tipo": "independente",
+      "arte": "story-sabado-0930.png"
+    },
+    {
+      "dia": "sabado",
+      "horario": "10:15",
+      "tipo": "post novo",
+      "arte": "story-sabado-1015.png"
+    },
+    {
+      "dia": "sabado",
+      "horario": "18:00",
+      "tipo": "independente",
+      "arte": "story-sabado-1800.png"
+    },
+    {
+      "dia": "domingo",
+      "horario": "10:00",
+      "tipo": "independente",
+      "arte": "story-domingo-1000.png"
+    },
+    {
+      "dia": "domingo",
+      "horario": "17:15",
+      "tipo": "post novo",
+      "arte": "story-domingo-1715.png"
+    },
+    {
+      "dia": "domingo",
+      "horario": "19:00",
+      "tipo": "interativo",
+      "arte": "story-domingo-1900.png",
+      "figurinha": "Enquete: Você organiza a semana no domingo?",
+      "opcoes": [
+        "Sempre",
+        "Vou no improviso"
+      ]
+    }
+  ]
+}
