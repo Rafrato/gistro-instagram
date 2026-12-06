@@ -1,0 +1,58 @@
+{
+  "observacao": "Complemento da semana 2026-12-07 gerado no domingo 06/12/2026. Só as vagas livres no Metricool foram produzidas; o semana.json original desta pasta continua valendo para o resto da semana.",
+  "ocupadas": [
+    {"dia": "segunda", "tipo": "feed", "horario": "09:00"},
+    {"dia": "quarta", "tipo": "feed", "horario": "12:00"},
+    {"dia": "quinta", "tipo": "feed", "horario": "09:00"},
+    {"dia": "sexta", "tipo": "feed", "horario": "10:00"},
+    {"dia": "terca", "tipo": "reels", "horario": "12:00"},
+    {"dia": "quinta", "tipo": "reels", "horario": "17:00"},
+    {"dia": "segunda", "tipo": "story", "horario": "09:15"},
+    {"dia": "segunda", "tipo": "story", "horario": "12:30"},
+    {"dia": "segunda", "tipo": "story", "horario": "18:30"},
+    {"dia": "terca", "tipo": "story", "horario": "09:30"},
+    {"dia": "terca", "tipo": "story", "horario": "12:30"},
+    {"dia": "terca", "tipo": "story", "horario": "18:30"},
+    {"dia": "quarta", "tipo": "story", "horario": "09:30"},
+    {"dia": "quarta", "tipo": "story", "horario": "12:15"},
+    {"dia": "quarta", "tipo": "story", "horario": "18:30"},
+    {"dia": "quinta", "tipo": "story", "horario": "09:15"},
+    {"dia": "quinta", "tipo": "story", "horario": "12:30"},
+    {"dia": "quinta", "tipo": "story", "horario": "17:15"},
+    {"dia": "sexta", "tipo": "story", "horario": "10:15"},
+    {"dia": "sexta", "tipo": "story", "horario": "12:30"},
+    {"dia": "sexta", "tipo": "story", "horario": "18:30"}
+  ],
+  "posts": [
+    {
+      "dia": "terca", "data": "2026-12-08", "horario": "15:00", "pilar": "gistro", "formato": "imagem",
+      "titulo": "Sumiu da prateleira e ninguém sabe para onde foi?",
+      "legenda": "Contou a prateleira, faltou produto e ninguém lembra de ter vendido?\n\nEm dezembro isso fica mais comum. A loja enche, uma troca acontece no balcão, um item quebra e vai para o lixo, outro é usado na própria loja. Cada saída tem um motivo, mas quase ninguém anota. No fim do mês, o estoque não fecha e a diferença vira mistério.\n\nNa prévia do Gistro, a aba Movimentações do estoque mostra tudo o que entrou e saiu de cada produto, com o motivo (um ajuste de contagem, um consumo interno) e quanto ficou depois. Quando a conta não bate, dá para ver onde a diferença começou, em vez de só descobrir que ela existe.\n\nA imagem é da prévia, com dados de demonstração. O Gistro ainda está em construção.\n\nNa sua loja, qual saída mais escapa da anotação: troca, quebra ou consumo? Conta aqui embaixo.",
+      "hashtags": ["#movimentacaodeestoque", "#perdasnoestoque", "#controledeestoque", "#mercearia", "#comerciolocal"],
+      "artes": ["terca.png"], "personagem": "ana", "tela": "telas/movimentacoes.png", "alertas": []
+    },
+    {
+      "dia": "sabado", "data": "2026-12-12", "horario": "10:00", "pilar": "comunidade e datas", "formato": "imagem",
+      "titulo": "Pegou encomenda de Natal? Anote 4 coisas na hora.",
+      "legenda": "Sábado de dezembro, balcão cheio, e o cliente pede: \"Me separa um panetone e duas tortas para o dia 24?\"\n\nEncomenda guardada de cabeça costuma dar confusão: o pedido some, o cliente aparece no dia errado ou ninguém lembra se o sinal foi pago.\n\nQuatro coisas para anotar antes de o cliente sair da loja:\n1. Nome e telefone de quem pediu\n2. O que, quanto e de que jeito (sabor, tamanho, embalagem)\n3. Dia e hora da retirada ou da entrega\n4. Quanto já foi pago e quanto falta\n\nVale para padaria, confeitaria, loja de presentes e para quem monta cesta de Natal. Um caderno só para as encomendas, longe do caderno do caixa, já evita boa parte dos problemas.\n\nVocê já está recebendo encomendas para o Natal? Conta nos comentários como organiza as suas.",
+      "hashtags": ["#encomendasdenatal", "#padaria", "#confeitaria", "#vendasdenatal", "#comerciolocal"],
+      "artes": ["sabado.png"], "personagem": "joao", "tela": "", "alertas": []
+    },
+    {
+      "dia": "domingo", "data": "2026-12-13", "horario": "17:00", "pilar": "planejamento", "formato": "imagem",
+      "titulo": "Antes de segunda, faça a conta da semana.",
+      "legenda": "Você sabe quanto vai sair do caixa entre segunda e sexta?\n\nDez minutos de domingo resolvem. Pegue um papel e escreva três linhas:\n\nVai entrar: o que os clientes combinaram de pagar nesta semana, vendas a prazo e serviços já agendados.\nVai sair: boletos, aluguel, fornecedores e salários. Quem tem funcionário com carteira assinada inclui aqui a 2ª parcela do 13º, que deve ser paga até sexta, 18/12.\nSobra prevista: a diferença entre as duas.\n\nSe a sobra der negativa, melhor descobrir hoje, com tempo para cobrar quem está atrasado, negociar um prazo ou adiar uma compra. Na sexta, sobra pouco o que fazer.\n\nOs números da arte são só um exemplo. Faça a sua conta hoje e guarde este post para repetir no próximo domingo.",
+      "hashtags": ["#planejamentofinanceiro", "#fluxodecaixa", "#caixadaempresa", "#prestadordeservicos", "#empreendedorismo"],
+      "artes": ["domingo.png"], "personagem": "bia", "tela": "", "alertas": ["Valores da arte marcados como Exemplo ilustrativo."]
+    }
+  ],
+  "reels": [],
+  "stories": [
+    {"dia": "sabado", "horario": "09:30", "tipo": "independente", "arte": "story-sabado-0930.png", "assunto": "Pix na tela do cliente não é Pix na conta"},
+    {"dia": "sabado", "horario": "10:15", "tipo": "post novo", "arte": "story-sabado-1015.png", "assunto": "Encomendas de Natal"},
+    {"dia": "sabado", "horario": "18:00", "tipo": "independente", "arte": "story-sabado-1800.png", "assunto": "Mito: venda pequena não precisa ser anotada"},
+    {"dia": "domingo", "horario": "10:00", "tipo": "independente", "arte": "story-domingo-1000.png", "assunto": "Frase de domingo: descansar também faz parte do trabalho"},
+    {"dia": "domingo", "horario": "17:15", "tipo": "post novo", "arte": "story-domingo-1715.png", "assunto": "A conta da semana"},
+    {"dia": "domingo", "horario": "19:00", "tipo": "interativo", "arte": "story-domingo-1900.png", "assunto": "Em dezembro, o que mais aperta o caixa?", "figurinha": "Enquete: Em dezembro, o que mais aperta o caixa?", "opcoes": ["Compra de mercadoria", "Contas fixas"]}
+  ]
+}
