@@ -1,0 +1,218 @@
+{
+  "observacao": "Complemento da semana 2026-12-14 gerado no domingo 13/12/2026. Só as vagas livres no Metricool (sábado 19 e domingo 20/12) foram produzidas; o semana.json original desta pasta continua valendo para segunda a sexta.",
+  "ocupadas": [
+    {
+      "dia": "segunda",
+      "tipo": "feed",
+      "horario": "12:00"
+    },
+    {
+      "dia": "terca",
+      "tipo": "feed",
+      "horario": "15:00"
+    },
+    {
+      "dia": "quarta",
+      "tipo": "feed",
+      "horario": "12:00"
+    },
+    {
+      "dia": "quinta",
+      "tipo": "feed",
+      "horario": "09:00"
+    },
+    {
+      "dia": "sexta",
+      "tipo": "feed",
+      "horario": "11:00"
+    },
+    {
+      "dia": "terca",
+      "tipo": "reels",
+      "horario": "12:00"
+    },
+    {
+      "dia": "quinta",
+      "tipo": "reels",
+      "horario": "17:00"
+    },
+    {
+      "dia": "segunda",
+      "tipo": "story",
+      "horario": "09:30"
+    },
+    {
+      "dia": "segunda",
+      "tipo": "story",
+      "horario": "12:15"
+    },
+    {
+      "dia": "segunda",
+      "tipo": "story",
+      "horario": "18:30"
+    },
+    {
+      "dia": "terca",
+      "tipo": "story",
+      "horario": "09:30"
+    },
+    {
+      "dia": "terca",
+      "tipo": "story",
+      "horario": "12:30"
+    },
+    {
+      "dia": "terca",
+      "tipo": "story",
+      "horario": "15:15"
+    },
+    {
+      "dia": "quarta",
+      "tipo": "story",
+      "horario": "09:30"
+    },
+    {
+      "dia": "quarta",
+      "tipo": "story",
+      "horario": "12:15"
+    },
+    {
+      "dia": "quarta",
+      "tipo": "story",
+      "horario": "18:30"
+    },
+    {
+      "dia": "quinta",
+      "tipo": "story",
+      "horario": "09:15"
+    },
+    {
+      "dia": "quinta",
+      "tipo": "story",
+      "horario": "12:30"
+    },
+    {
+      "dia": "quinta",
+      "tipo": "story",
+      "horario": "17:30"
+    },
+    {
+      "dia": "sexta",
+      "tipo": "story",
+      "horario": "09:30"
+    },
+    {
+      "dia": "sexta",
+      "tipo": "story",
+      "horario": "11:15"
+    },
+    {
+      "dia": "sexta",
+      "tipo": "story",
+      "horario": "18:30"
+    }
+  ],
+  "posts": [
+    {
+      "dia": "sabado",
+      "data": "2026-12-19",
+      "horario": "10:00",
+      "pilar": "comunidade e datas",
+      "formato": "imagem",
+      "titulo": "O vale-presente é pago hoje e usado depois.",
+      "legenda": "Cliente pediu para dar de presente uma escova, um corte ou uma tarde de cuidados no seu salão?\n\nO vale-presente é uma ótima venda de fim de ano, mas tem um detalhe: o dinheiro entra agora e o serviço só acontece depois. Se ninguém anotar, em março aparece um vale que ninguém lembra de ter vendido.\n\nAnote cada vale assim que vender:\n• o número do vale e o valor ou o serviço combinado;\n• a data da venda e até quando ele vale;\n• quem comprou e quem vai usar.\n\nE escreva a validade no próprio vale. Prazo muito curto pode ser considerado abusivo: o Procon-DF orienta que a validade seja razoável, geralmente de 6 a 12 meses. Na dúvida, consulte o Procon do seu estado.\n\nVale para salão, loja de roupas, padaria ou oficina: qualquer negócio que recebe hoje para entregar depois.\n\nVocê vende vale-presente? Conta aqui embaixo como faz o controle.\n\n#valepresente #presentedenatal #salaodebeleza #prestadordeservicos #negociolocal",
+      "hashtags": [
+        "#valepresente",
+        "#presentedenatal",
+        "#salaodebeleza",
+        "#prestadordeservicos",
+        "#negociolocal"
+      ],
+      "artes": [
+        "sabado.png"
+      ],
+      "personagem": "mari",
+      "tela": "",
+      "alertas": [
+        "Validade de vale-presente: citada a orientação do Procon-DF (geralmente 6 a 12 meses), apresentada como orientação, não como regra legal universal; a legenda manda consultar o Procon do estado."
+      ]
+    },
+    {
+      "dia": "domingo",
+      "data": "2026-12-20",
+      "horario": "17:00",
+      "pilar": "planejamento",
+      "formato": "imagem",
+      "titulo": "Semana do Natal: um passo por dia.",
+      "legenda": "A semana do Natal começa amanhã e parece que tudo precisa ser feito ao mesmo tempo?\n\nUma tarefa por dia já tira muito peso. Uma sugestão:\n\nSegunda: faça o último pedido ao fornecedor. Muitos reduzem as entregas no fim do ano.\nTerça: pague antes o que vence no dia 25. Feriado e boleto não combinam.\nQuarta: lembre quem ficou de te pagar antes do Natal.\nQuinta: confira o caixa antes de fechar, mesmo que a loja feche mais cedo.\nSexta: é Natal. Descanse.\nSábado: dia de trocas. Anote o que voltou e o que saiu, para o estoque continuar batendo.\n\nAjuste os dias à rotina do seu negócio.\n\nMande para quem divide a loja com você e combinem quem cuida de cada dia.\n\n#semanadonatal #planejamentodaloja #microempreendedor #comerciodebairro #varejolocal",
+      "hashtags": [
+        "#semanadonatal",
+        "#planejamentodaloja",
+        "#microempreendedor",
+        "#comerciodebairro",
+        "#varejolocal"
+      ],
+      "artes": [
+        "domingo.png"
+      ],
+      "personagem": "rafa",
+      "tela": "",
+      "alertas": []
+    }
+  ],
+  "reels": [],
+  "stories": [
+    {
+      "dia": "sabado",
+      "horario": "09:30",
+      "tipo": "independente",
+      "arte": "story-sabado-0930.png",
+      "assunto": "A maquininha também precisa de plano B",
+      "personagem": "ana"
+    },
+    {
+      "dia": "sabado",
+      "horario": "10:15",
+      "tipo": "post novo",
+      "arte": "story-sabado-1015.png",
+      "assunto": "Vale-presente"
+    },
+    {
+      "dia": "sabado",
+      "horario": "18:00",
+      "tipo": "independente",
+      "arte": "story-sabado-1800.png",
+      "assunto": "Mito: loja cheia é sinal de lucro alto",
+      "personagem": "joao"
+    },
+    {
+      "dia": "domingo",
+      "horario": "10:00",
+      "tipo": "independente",
+      "arte": "story-domingo-1000.png",
+      "assunto": "Quanto custou o Natal do seu negócio?",
+      "personagem": "carlos"
+    },
+    {
+      "dia": "domingo",
+      "horario": "17:15",
+      "tipo": "post novo",
+      "arte": "story-domingo-1715.png",
+      "assunto": "Semana do Natal, um passo por dia"
+    },
+    {
+      "dia": "domingo",
+      "horario": "19:00",
+      "tipo": "interativo",
+      "arte": "story-domingo-1900.png",
+      "assunto": "No dia 24, o seu negócio abre?",
+      "personagem": "bia",
+      "figurinha": "Enquete: No dia 24, o seu negócio abre?",
+      "opcoes": [
+        "Abre o dia todo",
+        "Fecha mais cedo",
+        "Não abre"
+      ]
+    }
+  ]
+}
