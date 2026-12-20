@@ -27,7 +27,9 @@
       ],
       "alertas": [
         "Horários conforme nota da Febraban de 11/12/2026. Feriados municipais podem mudar o atendimento em algumas cidades."
-      ]
+      ],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-5109252456230928202"
     },
     {
       "dia": "terca",
@@ -54,7 +56,9 @@
       ],
       "alertas": [
         "A tela é um recorte de telas/lista-de-compras.png (só a tabela), para o texto ficar mais legível."
-      ]
+      ],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=6773535027836308775"
     },
     {
       "dia": "quarta",
@@ -91,7 +95,9 @@
       ],
       "alertas": [
         "Tema tributário: conferir antes de aprovar. Valores e datas conferidos em páginas do Ministério do Empreendedorismo (17/12/2026), da Câmara dos Deputados e na cartilha da Receita. O texto da LC 238/2026 no Planalto e a notícia da Receita de 18/12 não abriram nesta execução."
-      ]
+      ],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-8829234154470355788"
     },
     {
       "dia": "quinta",
@@ -118,7 +124,9 @@
       ],
       "alertas": [
         "Sem tela: não há recorte de lançamentos recorrentes na biblioteca."
-      ]
+      ],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=4352805753974247024"
     },
     {
       "dia": "sexta",
@@ -142,7 +150,9 @@
       "texto_alternativo": [
         "Post de Natal com João, Dona Lúcia e Rafa: hoje o balcão também descansa. Qual venda ou cliente marcou o seu ano?"
       ],
-      "alertas": []
+      "alertas": [],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-1914923073087779872"
     },
     {
       "dia": "sabado",
@@ -167,7 +177,9 @@
       "texto_alternativo": [
         "Post com a Dona Lúcia: toda troca mexe no estoque duas vezes. Registre o que voltou, o que saiu e a diferença de valor."
       ],
-      "alertas": []
+      "alertas": [],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-61570134382588603"
     },
     {
       "dia": "domingo",
@@ -176,7 +188,7 @@
       "pilar": "planejamento",
       "formato": "imagem",
       "titulo": "Tire uma foto do seu negócio em 31/12.",
-      "legenda": "Se alguém perguntar como foi o seu 2026, você responde com um número ou com um \"foi corrido\"?\n\nNesta semana, reserve meia hora para registrar quatro números do seu negócio no dia 31/12:\n\n1. Quanto vendeu no ano, somando todas as formas de pagamento.\n2. Quanto tem a receber: fiado, parcelas e serviços entregues e ainda não pagos.\n3. Quanto tem a pagar: fornecedores, empréstimos e contas já assumidas.\n4. Quanto tem em estoque, pelo preço que você pagou.\n\nNão precisa ficar perfeito. Um valor aproximado, anotado com a data, já mostra de onde você parte e serve de comparação no fim de 2027.\n\nSe puder, faça até quarta, 30/12, o último dia de atendimento normal nos bancos.\n\nColoque um lembrete no celular agora, com o título \"foto do negócio\".",
+      "legenda": "Se alguém perguntar como foi o seu 2026, você responde com um número ou com um \"foi corrido\"?\n\nNa semana que começa amanhã, reserve meia hora e registre quatro números do seu negócio no fechamento do ano:\n\n1. Quanto vendeu no ano, somando todas as formas de pagamento.\n2. Quanto tem a receber: fiado, parcelas e serviços entregues e ainda não pagos.\n3. Quanto tem a pagar: fornecedores, empréstimos e contas já assumidas.\n4. Quanto tem em estoque, pelo preço que você pagou.\n\nNão precisa ficar perfeito. Um valor aproximado, anotado com a data, já mostra de onde você parte e serve de comparação no fim de 2027.\n\nVai viajar na virada? Feche os números antes e anote o dia em que fez a conta.\n\nColoque um lembrete no celular agora, com o título \"foto do negócio\".",
       "hashtags": [
         "#balancodoano",
         "#planejamento2027",
@@ -192,7 +204,9 @@
       "texto_alternativo": [
         "Post com o Carlos: tire uma foto do seu negócio em 31/12. Quanto vendeu em 2026, quanto tem a receber, a pagar e em estoque."
       ],
-      "alertas": []
+      "alertas": [],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-2806256328962585427"
     }
   ],
   "reels": [
@@ -214,7 +228,9 @@
       "texto_alternativo": [
         "Reels de texto animado: depois do Natal, não reponha tudo. O que repor, o que não comprar e o que vender antes."
       ],
-      "alertas": []
+      "alertas": [],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-6247477860494784553"
     },
     {
       "dia": "quinta",
@@ -236,7 +252,9 @@
       ],
       "alertas": [
         "O termo pró-labore aparece só na hashtag. A forma de retirada (pró-labore, lucro) muda conforme o tipo de empresa; o Reels não entra nisso."
-      ]
+      ],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=8413065895727743235"
     }
   ],
   "stories": [
@@ -248,7 +266,9 @@
       "arte": "story-segunda-0930.png",
       "assunto": "O horário de Natal já está avisado?",
       "personagem": "rafa",
-      "texto_alternativo": "Story checklist com o Rafa: o horário de Natal já está avisado na porta, no perfil, nos mapas e para os clientes fiéis?"
+      "texto_alternativo": "Story checklist com o Rafa: o horário de Natal já está avisado na porta, no perfil, nos mapas e para os clientes fiéis?",
+      "situacao": "agendado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=3008997183042113386"
     },
     {
       "dia": "segunda",
@@ -258,7 +278,9 @@
       "arte": "story-segunda-1215.png",
       "assunto": "O banco fecha antes da sua loja",
       "personagem": "",
-      "texto_alternativo": "Story: post novo no perfil, o banco fecha antes da sua loja."
+      "texto_alternativo": "Story: post novo no perfil, o banco fecha antes da sua loja.",
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=8696210961241292994"
     },
     {
       "dia": "segunda",
@@ -275,7 +297,9 @@
         "Cartão",
         "Dinheiro",
         "Fiado, para depois"
-      ]
+      ],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=1137453891739666710"
     },
     {
       "dia": "terca",
@@ -285,7 +309,9 @@
       "arte": "story-terca-0930.png",
       "assunto": "Chegou produto novo? O antigo vai para a frente",
       "personagem": "ana",
-      "texto_alternativo": "Story dica com a Ana: chegou produto novo? O antigo vai para a frente."
+      "texto_alternativo": "Story dica com a Ana: chegou produto novo? O antigo vai para a frente.",
+      "situacao": "agendado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-3934780135935686700"
     },
     {
       "dia": "terca",
@@ -295,7 +321,9 @@
       "arte": "story-terca-1215.png",
       "assunto": "Depois do Natal, não reponha tudo",
       "personagem": "",
-      "texto_alternativo": "Story: Reels novo no perfil, depois do Natal, não reponha tudo."
+      "texto_alternativo": "Story: Reels novo no perfil, depois do Natal, não reponha tudo.",
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-7916628856691274453"
     },
     {
       "dia": "terca",
@@ -305,7 +333,9 @@
       "arte": "story-terca-1515.png",
       "assunto": "O que repor primeiro",
       "personagem": "",
-      "texto_alternativo": "Story: post novo no perfil, o que repor primeiro quando a prateleira esvazia."
+      "texto_alternativo": "Story: post novo no perfil, o que repor primeiro quando a prateleira esvazia.",
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-803500925674959463"
     },
     {
       "dia": "quarta",
@@ -315,7 +345,9 @@
       "arte": "story-quarta-0930.png",
       "assunto": "Orçamento sem data vira preço antigo",
       "personagem": "carlos",
-      "texto_alternativo": "Story dica com o Carlos: orçamento sem data vira preço antigo. Escreva até quando o valor vale."
+      "texto_alternativo": "Story dica com o Carlos: orçamento sem data vira preço antigo. Escreva até quando o valor vale.",
+      "situacao": "agendado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-128422359348392780"
     },
     {
       "dia": "quarta",
@@ -325,7 +357,9 @@
       "arte": "story-quarta-1215.png",
       "assunto": "MEI: quanto você faturou em 2026?",
       "personagem": "",
-      "texto_alternativo": "Story: post novo no perfil, MEI, o teto muda em janeiro e a conta é de agora."
+      "texto_alternativo": "Story: post novo no perfil, MEI, o teto muda em janeiro e a conta é de agora.",
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-6668853479535982893"
     },
     {
       "dia": "quarta",
@@ -341,7 +375,9 @@
         "Já somei tudo",
         "Tenho uma ideia",
         "Ainda não somei"
-      ]
+      ],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-6722686374138263094"
     },
     {
       "dia": "quinta",
@@ -351,7 +387,9 @@
       "arte": "story-quinta-0915.png",
       "assunto": "O aluguel volta todo mês",
       "personagem": "",
-      "texto_alternativo": "Story: post novo no perfil, o aluguel volta todo mês; anotar, só uma vez."
+      "texto_alternativo": "Story: post novo no perfil, o aluguel volta todo mês; anotar, só uma vez.",
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=5145274433467862904"
     },
     {
       "dia": "quinta",
@@ -361,7 +399,9 @@
       "arte": "story-quinta-0930.png",
       "assunto": "Não deixe a gaveta cheia no feriado",
       "personagem": "ana",
-      "texto_alternativo": "Story dica com a Ana: não deixe a gaveta do caixa cheia no feriado. Conte, anote e guarde."
+      "texto_alternativo": "Story dica com a Ana: não deixe a gaveta do caixa cheia no feriado. Conte, anote e guarde.",
+      "situacao": "agendado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=6734305356214976861"
     },
     {
       "dia": "quinta",
@@ -371,7 +411,9 @@
       "arte": "story-quinta-1715.png",
       "assunto": "Quanto o seu negócio te pagou em 2026?",
       "personagem": "",
-      "texto_alternativo": "Story: Reels novo no perfil, quanto o seu negócio te pagou em 2026?"
+      "texto_alternativo": "Story: Reels novo no perfil, quanto o seu negócio te pagou em 2026?",
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=5601562727486342515"
     },
     {
       "dia": "sexta",
@@ -381,7 +423,9 @@
       "arte": "story-sexta-0930.png",
       "assunto": "Feliz Natal para quem fez o ano acontecer",
       "personagem": "ana, carlos e mari",
-      "texto_alternativo": "Story de Natal com Ana, Carlos e Mari: feliz Natal para quem fez o ano acontecer."
+      "texto_alternativo": "Story de Natal com Ana, Carlos e Mari: feliz Natal para quem fez o ano acontecer.",
+      "situacao": "agendado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-833793297989222265"
     },
     {
       "dia": "sexta",
@@ -391,7 +435,9 @@
       "arte": "story-sexta-1115.png",
       "assunto": "Qual venda marcou o seu ano?",
       "personagem": "",
-      "texto_alternativo": "Story: post novo no perfil, qual venda marcou o seu ano?"
+      "texto_alternativo": "Story: post novo no perfil, qual venda marcou o seu ano?",
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-9182588493129889434"
     },
     {
       "dia": "sexta",
@@ -401,7 +447,9 @@
       "arte": "story-sexta-1800.png",
       "assunto": "Separe um canto só para as trocas",
       "personagem": "lucia",
-      "texto_alternativo": "Story dica com a Dona Lúcia: vai abrir amanhã? Separe um canto só para as trocas."
+      "texto_alternativo": "Story dica com a Dona Lúcia: vai abrir amanhã? Separe um canto só para as trocas.",
+      "situacao": "agendado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=7024344520855867285"
     },
     {
       "dia": "sabado",
@@ -411,7 +459,9 @@
       "arte": "story-sabado-0930.png",
       "assunto": "Anote agora para o Natal de 2027",
       "personagem": "mari",
-      "texto_alternativo": "Story checklist com a Mari: antes de guardar a decoração, anote o que sobrou, o que faltou, quanto gastou e em que caixa está."
+      "texto_alternativo": "Story checklist com a Mari: antes de guardar a decoração, anote o que sobrou, o que faltou, quanto gastou e em que caixa está.",
+      "situacao": "agendado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-3222394974590383986"
     },
     {
       "dia": "sabado",
@@ -421,7 +471,9 @@
       "arte": "story-sabado-1015.png",
       "assunto": "Toda troca mexe no estoque duas vezes",
       "personagem": "",
-      "texto_alternativo": "Story: post novo no perfil, toda troca mexe no estoque duas vezes."
+      "texto_alternativo": "Story: post novo no perfil, toda troca mexe no estoque duas vezes.",
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=-3819095703155621610"
     },
     {
       "dia": "sabado",
@@ -431,7 +483,9 @@
       "arte": "story-sabado-1800.png",
       "assunto": "Bastidores: a busca de produtos na prévia",
       "personagem": "rafa",
-      "texto_alternativo": "Story de bastidores com o Rafa: na prévia do Gistro, a busca de produtos aceita marca, SKU ou código de barras."
+      "texto_alternativo": "Story de bastidores com o Rafa: na prévia do Gistro, a busca de produtos aceita marca, SKU ou código de barras.",
+      "situacao": "agendado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=8600908751060028788"
     },
     {
       "dia": "domingo",
@@ -441,7 +495,9 @@
       "arte": "story-domingo-1000.png",
       "assunto": "Mito: virou o ano, posso jogar os papéis fora",
       "personagem": "joao",
-      "texto_alternativo": "Story mito ou verdade com o João: virou o ano, posso jogar os papéis fora. Mito."
+      "texto_alternativo": "Story mito ou verdade com o João: virou o ano, posso jogar os papéis fora. Mito.",
+      "situacao": "agendado",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=8938601359918385125"
     },
     {
       "dia": "domingo",
@@ -451,7 +507,9 @@
       "arte": "story-domingo-1715.png",
       "assunto": "A foto do seu negócio em 31/12",
       "personagem": "",
-      "texto_alternativo": "Story: post novo no perfil, a foto do seu negócio em 31/12 em 4 números."
+      "texto_alternativo": "Story: post novo no perfil, a foto do seu negócio em 31/12 em 4 números.",
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=780131950030048762"
     },
     {
       "dia": "domingo",
@@ -465,7 +523,9 @@
       "figurinha": "Caixa de perguntas: O que você quer fazer diferente em 2027?",
       "opcoes": [
         "(resposta aberta)"
-      ]
+      ],
+      "situacao": "rascunho",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8297920&openWithPostUuid=3111784086057929141"
     }
   ]
 }
