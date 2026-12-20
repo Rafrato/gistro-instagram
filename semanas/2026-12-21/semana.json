@@ -1,0 +1,471 @@
+{
+  "observacao": "Semana inteira livre no Metricool em 20/12/2026: nenhuma vaga ocupada. Reels no estilo de reels/ESTILO.md (motor reel_palavra.py), o mais recente do repositório.",
+  "ocupadas": [],
+  "posts": [
+    {
+      "dia": "segunda",
+      "data": "2026-12-21",
+      "horario": "12:00",
+      "pilar": "educativo",
+      "formato": "imagem",
+      "titulo": "O banco fecha antes da sua loja.",
+      "legenda": "Vai precisar de troco, depósito ou atendimento no banco nos próximos dias? Olhe o calendário antes de sair da loja.\n\nSegundo a Febraban, na quinta, 24/12, as agências atendem só das 9h às 11h, no horário de Brasília. Nos estados com uma ou duas horas de diferença, é das 8h às 10h. No Natal, não abrem. O último dia de atendimento normal do ano é quarta, 30/12. Em 31/12 e 1º/1 não há atendimento presencial, e as agências reabrem na segunda, 4/1.\n\nTrês cuidados:\n• separe o troco até quarta, 23/12;\n• não deixe na loja o dinheiro do feriado;\n• veja o que vence nesses dias. Água, luz e telefone podem ser pagos no dia útil seguinte, sem acréscimo. Imposto, não: pague antes.\n\nPix e aplicativo do banco continuam funcionando.\n\nMande para quem cuida do depósito aí no seu negócio.",
+      "hashtags": [
+        "#feriadobancario",
+        "#bancosnofimdeano",
+        "#caixadaloja",
+        "#pequenocomercio",
+        "#rotinadeloja"
+      ],
+      "artes": [
+        "segunda.png"
+      ],
+      "personagem": "ana",
+      "tela": "",
+      "texto_alternativo": [
+        "Post com a Ana: o banco fecha antes da sua loja. 24/12 das 9h às 11h, 25/12 fechado, 30/12 último dia normal, 31/12 sem atendimento, 4/1 agências reabrem."
+      ],
+      "alertas": [
+        "Horários conforme nota da Febraban de 11/12/2026. Feriados municipais podem mudar o atendimento em algumas cidades."
+      ]
+    },
+    {
+      "dia": "terca",
+      "data": "2026-12-22",
+      "horario": "15:00",
+      "pilar": "gistro",
+      "formato": "imagem",
+      "titulo": "O Natal esvazia a prateleira. O que repor primeiro?",
+      "legenda": "Dia 26, prateleira cheia de buracos e o fornecedor perguntando: \"o que vai querer?\"\n\nResponder de memória é arriscado. Você lembra do que o cliente pediu ontem, esquece a água que está pela metade e compra de novo o que ainda tem no depósito. O buraco continua na prateleira e o dinheiro vai para o lugar errado.\n\nNa prévia do Gistro, a lista de compras do estoque compara o que cada produto tem com o mínimo que você definiu e mostra quanto falta para voltar a esse mínimo, separado por categoria. Na imagem, o suco de laranja zerou e o mínimo é 20: faltam 20 unidades.\n\nAssim, a conversa com o fornecedor começa por uma lista, e você decide o que entra no pedido.\n\nA tela é da prévia, com dados de demonstração. O Gistro ainda está em construção. Acompanhe por aqui as próximas telas.",
+      "hashtags": [
+        "#reposicaodeestoque",
+        "#listadecompras",
+        "#estoqueminimo",
+        "#mercearia",
+        "#minimercado"
+      ],
+      "artes": [
+        "terca.png"
+      ],
+      "personagem": "joao",
+      "tela": "telas/lista-de-compras.png",
+      "texto_alternativo": [
+        "Post com o João e a lista de compras da prévia do Gistro: água, refrigerante e suco, com quanto falta para cada um voltar ao mínimo."
+      ],
+      "alertas": [
+        "A tela é um recorte de telas/lista-de-compras.png (só a tabela), para o texto ficar mais legível."
+      ]
+    },
+    {
+      "dia": "quarta",
+      "data": "2026-12-23",
+      "horario": "12:00",
+      "pilar": "educativo",
+      "formato": "carrossel",
+      "titulo": "MEI: quanto você faturou em 2026?",
+      "legenda": "Você é MEI e ouviu que o teto subiu para R$ 110 mil? Subiu, mas só a partir de 1º de janeiro de 2027. O faturamento deste ano ainda se compara com R$ 81 mil.\n\nPor isso, a conta é de agora: some tudo o que o negócio vendeu de janeiro a dezembro, em dinheiro, Pix ou cartão, antes de descontar os gastos.\n\nSegundo o Ministério do Empreendedorismo, quem faturou até R$ 97,2 mil em 2026 continua no Simei em 2027, se cumprir os demais requisitos. Quem passou disso, até R$ 110 mil, pode pedir nova opção até 29 de janeiro, no Portal do Simples Nacional.\n\nPassou dos R$ 81 mil? Fale com um contador: pode haver imposto sobre o excesso e uma comunicação a fazer. Para quem abriu em 2026, o limite é proporcional.\n\nSalve este post e faça a soma ainda nesta semana.",
+      "hashtags": [
+        "#mei2027",
+        "#limitemei",
+        "#microempreendedorindividual",
+        "#dasmei",
+        "#simplesnacional"
+      ],
+      "artes": [
+        "quarta-1.png",
+        "quarta-2.png",
+        "quarta-3.png",
+        "quarta-4.png",
+        "quarta-5.png",
+        "quarta-6.png"
+      ],
+      "personagem": "mari",
+      "tela": "",
+      "texto_alternativo": [
+        "Capa com a Mari: MEI, quanto você faturou em 2026?",
+        "O teto novo só vale em 2027: R$ 81 mil em 2026 e R$ 110 mil a partir de 1º/1/2027.",
+        "Some tudo o que o negócio vendeu no ano. Quem abriu em 2026 tem limite proporcional de R$ 6.750 por mês.",
+        "O que acontece em 2027 para quem faturou até R$ 81 mil, até R$ 97,2 mil e até R$ 110 mil.",
+        "3 datas do MEI em 2027: 20/1, DAS; 29/1, opção pelo Simei; 31/5, declaração anual.",
+        "Resumo: some as vendas, compare com R$ 81 mil e, se passou, fale com um contador."
+      ],
+      "alertas": [
+        "Tema tributário: conferir antes de aprovar. Valores e datas conferidos em páginas do Ministério do Empreendedorismo (17/12/2026), da Câmara dos Deputados e na cartilha da Receita. O texto da LC 238/2026 no Planalto e a notícia da Receita de 18/12 não abriram nesta execução."
+      ]
+    },
+    {
+      "dia": "quinta",
+      "data": "2026-12-24",
+      "horario": "09:00",
+      "pilar": "gistro",
+      "formato": "imagem",
+      "titulo": "O aluguel volta todo mês. Anotar, só uma vez.",
+      "legenda": "Aluguel, internet, contador, sistema, mensalidade: quantas contas do seu negócio são iguais todos os meses?\n\nElas são as mais fáceis de prever e, mesmo assim, muita gente só lembra quando o boleto chega. Aí o dinheiro que parecia livre já tinha dono.\n\nNa prévia do Gistro, uma conta que se repete pode ser cadastrada como lançamento recorrente. O exemplo é o aluguel, todo dia 5. Dá até para filtrar só os recorrentes e ver de uma vez o que é fixo no mês.\n\nUm exercício para hoje, com ou sem sistema: liste suas contas fixas, com dia e valor, e some. Esse total é o mínimo que janeiro vai pedir do seu caixa, antes de qualquer compra.\n\nO Gistro ainda está em construção, e os dias da arte são um exemplo ilustrativo.\n\nQual conta fixa mais pesa no seu mês?",
+      "hashtags": [
+        "#contasfixas",
+        "#despesasfixas",
+        "#contasapagar",
+        "#prestadordeservico",
+        "#financasdonegocio"
+      ],
+      "artes": [
+        "quinta.png"
+      ],
+      "personagem": "bia",
+      "tela": "",
+      "texto_alternativo": [
+        "Post com a Bia: o aluguel volta todo mês; anotar, só uma vez. Exemplo ilustrativo de contas com dia fixo: aluguel, internet e contador."
+      ],
+      "alertas": [
+        "Sem tela: não há recorte de lançamentos recorrentes na biblioteca."
+      ]
+    },
+    {
+      "dia": "sexta",
+      "data": "2026-12-25",
+      "horario": "11:00",
+      "pilar": "bastidores e comunidade",
+      "formato": "imagem",
+      "titulo": "Hoje o balcão também descansa.",
+      "legenda": "Quem passou dezembro inteiro atendendo merece um dia sem responder \"tem desse em outro tamanho?\".\n\nDo João, da Dona Lúcia, do Rafa e de todo o pessoal que aparece por aqui: feliz Natal.\n\nO Gistro ainda está em construção, e é pensando na rotina de quem abre a porta todo dia que a gente decide o que entra nele. Por isso, este post não traz dica nem tarefa. Só uma pergunta, para responder com calma, entre a sobremesa e o café:\n\nQual venda ou qual cliente marcou o seu ano?\n\nPode ser a maior, a mais difícil, a primeira ou aquela que terminou em amizade. Conta aqui nos comentários.",
+      "hashtags": [
+        "#feliznatal",
+        "#vidadecomerciante",
+        "#historiasdebalcao",
+        "#negociodebairro"
+      ],
+      "artes": [
+        "sexta.png"
+      ],
+      "personagem": "joao, lucia e rafa",
+      "tela": "",
+      "texto_alternativo": [
+        "Post de Natal com João, Dona Lúcia e Rafa: hoje o balcão também descansa. Qual venda ou cliente marcou o seu ano?"
+      ],
+      "alertas": []
+    },
+    {
+      "dia": "sabado",
+      "data": "2026-12-26",
+      "horario": "10:00",
+      "pilar": "comunidade e datas",
+      "formato": "imagem",
+      "titulo": "Toda troca mexe no estoque duas vezes.",
+      "legenda": "\"Ganhei, mas não serviu.\" Quantas vezes você vai ouvir isso hoje?\n\nNa pressa do balcão, a blusa M volta, a G sai e ninguém anota, porque \"foi só uma troca\". Só que o estoque mudou duas vezes: o controle ainda mostra uma G que não existe mais e esconde a M que voltou.\n\nTrês registros resolvem:\n1. O que voltou: confira a peça e dê entrada.\n2. O que saiu: dê baixa.\n3. A diferença: se os preços são diferentes, anote quanto recebeu ou devolveu.\n\nE um cuidado: peça com defeito não volta para a prateleira. Separe, identifique e combine com o fornecedor.\n\nSe hoje estiver corrido, um caderno ao lado do caixa já serve. O importante é passar para o controle antes de fechar.\n\nO que mais volta na sua loja depois do Natal: tamanho, cor ou presente repetido?",
+      "hashtags": [
+        "#trocadepresentes",
+        "#posnatal",
+        "#lojaderoupa",
+        "#modafeminina",
+        "#estoquedaloja"
+      ],
+      "artes": [
+        "sabado.png"
+      ],
+      "personagem": "lucia",
+      "tela": "",
+      "texto_alternativo": [
+        "Post com a Dona Lúcia: toda troca mexe no estoque duas vezes. Registre o que voltou, o que saiu e a diferença de valor."
+      ],
+      "alertas": []
+    },
+    {
+      "dia": "domingo",
+      "data": "2026-12-27",
+      "horario": "17:00",
+      "pilar": "planejamento",
+      "formato": "imagem",
+      "titulo": "Tire uma foto do seu negócio em 31/12.",
+      "legenda": "Se alguém perguntar como foi o seu 2026, você responde com um número ou com um \"foi corrido\"?\n\nNesta semana, reserve meia hora para registrar quatro números do seu negócio no dia 31/12:\n\n1. Quanto vendeu no ano, somando todas as formas de pagamento.\n2. Quanto tem a receber: fiado, parcelas e serviços entregues e ainda não pagos.\n3. Quanto tem a pagar: fornecedores, empréstimos e contas já assumidas.\n4. Quanto tem em estoque, pelo preço que você pagou.\n\nNão precisa ficar perfeito. Um valor aproximado, anotado com a data, já mostra de onde você parte e serve de comparação no fim de 2027.\n\nSe puder, faça até quarta, 30/12, o último dia de atendimento normal nos bancos.\n\nColoque um lembrete no celular agora, com o título \"foto do negócio\".",
+      "hashtags": [
+        "#balancodoano",
+        "#planejamento2027",
+        "#numerosdonegocio",
+        "#donodenegocio",
+        "#gestaosimples"
+      ],
+      "artes": [
+        "domingo.png"
+      ],
+      "personagem": "carlos",
+      "tela": "",
+      "texto_alternativo": [
+        "Post com o Carlos: tire uma foto do seu negócio em 31/12. Quanto vendeu em 2026, quanto tem a receber, a pagar e em estoque."
+      ],
+      "alertas": []
+    }
+  ],
+  "reels": [
+    {
+      "dia": "terca",
+      "data": "2026-12-22",
+      "horario": "12:00",
+      "titulo": "Depois do Natal, não reponha tudo.",
+      "legenda": "Prateleira vazia dá vontade de comprar tudo de novo, né?\n\nAntes do pedido, separe em três grupos: o que acabou e vende o ano todo, o que era só do Natal e o que sobrou. Só o primeiro entra na lista agora.\n\nNa prévia do Gistro, a lista de compras mostra quanto falta para cada produto voltar ao mínimo. A escolha do que pedir continua sendo sua.\n\nO que acabou primeiro aí na sua loja neste dezembro?",
+      "hashtags": [
+        "#reposicao",
+        "#comprasdaloja",
+        "#estoqueparado",
+        "#varejolocal"
+      ],
+      "video": "reels-terca.mp4",
+      "quadro": "reels-terca-quadro.png",
+      "capa_ms": 1600,
+      "texto_alternativo": [
+        "Reels de texto animado: depois do Natal, não reponha tudo. O que repor, o que não comprar e o que vender antes."
+      ],
+      "alertas": []
+    },
+    {
+      "dia": "quinta",
+      "data": "2026-12-24",
+      "horario": "17:00",
+      "titulo": "Quanto o seu negócio te pagou em 2026?",
+      "legenda": "Você sabe quanto vendeu no ano. E quanto foi para o seu bolso?\n\nQuando a retirada acontece \"conforme sobra\", a conta de casa e a do negócio se misturam, e nenhuma das duas fecha.\n\nPara 2027, três passos: um valor fixo que o caixa consiga pagar, um dia certo para receber e o hábito de anotar tudo o que sair fora disso.\n\nHoje é véspera de Natal. Guarde a ideia e pense nela com calma na semana que vem.",
+      "hashtags": [
+        "#prolabore",
+        "#retiradadosocio",
+        "#financaspessoais",
+        "#donodonegocio"
+      ],
+      "video": "reels-quinta.mp4",
+      "quadro": "reels-quinta-quadro.png",
+      "capa_ms": 1800,
+      "texto_alternativo": [
+        "Reels de texto animado: quanto o seu negócio te pagou em 2026? Valor fixo, dia certo e anotar o que sair fora disso."
+      ],
+      "alertas": [
+        "O termo pró-labore aparece só na hashtag. A forma de retirada (pró-labore, lucro) muda conforme o tipo de empresa; o Reels não entra nisso."
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "dia": "segunda",
+      "data": "2026-12-21",
+      "horario": "09:30",
+      "tipo": "independente",
+      "arte": "story-segunda-0930.png",
+      "assunto": "O horário de Natal já está avisado?",
+      "personagem": "rafa",
+      "texto_alternativo": "Story checklist com o Rafa: o horário de Natal já está avisado na porta, no perfil, nos mapas e para os clientes fiéis?"
+    },
+    {
+      "dia": "segunda",
+      "data": "2026-12-21",
+      "horario": "12:15",
+      "tipo": "post novo",
+      "arte": "story-segunda-1215.png",
+      "assunto": "O banco fecha antes da sua loja",
+      "personagem": "",
+      "texto_alternativo": "Story: post novo no perfil, o banco fecha antes da sua loja."
+    },
+    {
+      "dia": "segunda",
+      "data": "2026-12-21",
+      "horario": "18:00",
+      "tipo": "interativo",
+      "arte": "story-segunda-1800.png",
+      "assunto": "Hoje, o que mais entra no seu caixa?",
+      "personagem": "bia",
+      "texto_alternativo": "Story enquete com a Bia: hoje, o que mais entra no seu caixa?",
+      "figurinha": "Enquete: O que mais entra no seu caixa?",
+      "opcoes": [
+        "Pix",
+        "Cartão",
+        "Dinheiro",
+        "Fiado, para depois"
+      ]
+    },
+    {
+      "dia": "terca",
+      "data": "2026-12-22",
+      "horario": "09:30",
+      "tipo": "independente",
+      "arte": "story-terca-0930.png",
+      "assunto": "Chegou produto novo? O antigo vai para a frente",
+      "personagem": "ana",
+      "texto_alternativo": "Story dica com a Ana: chegou produto novo? O antigo vai para a frente."
+    },
+    {
+      "dia": "terca",
+      "data": "2026-12-22",
+      "horario": "12:15",
+      "tipo": "reels novo",
+      "arte": "story-terca-1215.png",
+      "assunto": "Depois do Natal, não reponha tudo",
+      "personagem": "",
+      "texto_alternativo": "Story: Reels novo no perfil, depois do Natal, não reponha tudo."
+    },
+    {
+      "dia": "terca",
+      "data": "2026-12-22",
+      "horario": "15:15",
+      "tipo": "post novo",
+      "arte": "story-terca-1515.png",
+      "assunto": "O que repor primeiro",
+      "personagem": "",
+      "texto_alternativo": "Story: post novo no perfil, o que repor primeiro quando a prateleira esvazia."
+    },
+    {
+      "dia": "quarta",
+      "data": "2026-12-23",
+      "horario": "09:30",
+      "tipo": "independente",
+      "arte": "story-quarta-0930.png",
+      "assunto": "Orçamento sem data vira preço antigo",
+      "personagem": "carlos",
+      "texto_alternativo": "Story dica com o Carlos: orçamento sem data vira preço antigo. Escreva até quando o valor vale."
+    },
+    {
+      "dia": "quarta",
+      "data": "2026-12-23",
+      "horario": "12:15",
+      "tipo": "post novo",
+      "arte": "story-quarta-1215.png",
+      "assunto": "MEI: quanto você faturou em 2026?",
+      "personagem": "",
+      "texto_alternativo": "Story: post novo no perfil, MEI, o teto muda em janeiro e a conta é de agora."
+    },
+    {
+      "dia": "quarta",
+      "data": "2026-12-23",
+      "horario": "18:00",
+      "tipo": "interativo",
+      "arte": "story-quarta-1800.png",
+      "assunto": "Você já sabe quanto faturou em 2026?",
+      "personagem": "mari",
+      "texto_alternativo": "Story enquete com a Mari: você já sabe quanto faturou em 2026?",
+      "figurinha": "Enquete: Quanto faturou em 2026?",
+      "opcoes": [
+        "Já somei tudo",
+        "Tenho uma ideia",
+        "Ainda não somei"
+      ]
+    },
+    {
+      "dia": "quinta",
+      "data": "2026-12-24",
+      "horario": "09:15",
+      "tipo": "post novo",
+      "arte": "story-quinta-0915.png",
+      "assunto": "O aluguel volta todo mês",
+      "personagem": "",
+      "texto_alternativo": "Story: post novo no perfil, o aluguel volta todo mês; anotar, só uma vez."
+    },
+    {
+      "dia": "quinta",
+      "data": "2026-12-24",
+      "horario": "09:30",
+      "tipo": "independente",
+      "arte": "story-quinta-0930.png",
+      "assunto": "Não deixe a gaveta cheia no feriado",
+      "personagem": "ana",
+      "texto_alternativo": "Story dica com a Ana: não deixe a gaveta do caixa cheia no feriado. Conte, anote e guarde."
+    },
+    {
+      "dia": "quinta",
+      "data": "2026-12-24",
+      "horario": "17:15",
+      "tipo": "reels novo",
+      "arte": "story-quinta-1715.png",
+      "assunto": "Quanto o seu negócio te pagou em 2026?",
+      "personagem": "",
+      "texto_alternativo": "Story: Reels novo no perfil, quanto o seu negócio te pagou em 2026?"
+    },
+    {
+      "dia": "sexta",
+      "data": "2026-12-25",
+      "horario": "09:30",
+      "tipo": "independente",
+      "arte": "story-sexta-0930.png",
+      "assunto": "Feliz Natal para quem fez o ano acontecer",
+      "personagem": "ana, carlos e mari",
+      "texto_alternativo": "Story de Natal com Ana, Carlos e Mari: feliz Natal para quem fez o ano acontecer."
+    },
+    {
+      "dia": "sexta",
+      "data": "2026-12-25",
+      "horario": "11:15",
+      "tipo": "post novo",
+      "arte": "story-sexta-1115.png",
+      "assunto": "Qual venda marcou o seu ano?",
+      "personagem": "",
+      "texto_alternativo": "Story: post novo no perfil, qual venda marcou o seu ano?"
+    },
+    {
+      "dia": "sexta",
+      "data": "2026-12-25",
+      "horario": "18:00",
+      "tipo": "independente",
+      "arte": "story-sexta-1800.png",
+      "assunto": "Separe um canto só para as trocas",
+      "personagem": "lucia",
+      "texto_alternativo": "Story dica com a Dona Lúcia: vai abrir amanhã? Separe um canto só para as trocas."
+    },
+    {
+      "dia": "sabado",
+      "data": "2026-12-26",
+      "horario": "09:30",
+      "tipo": "independente",
+      "arte": "story-sabado-0930.png",
+      "assunto": "Anote agora para o Natal de 2027",
+      "personagem": "mari",
+      "texto_alternativo": "Story checklist com a Mari: antes de guardar a decoração, anote o que sobrou, o que faltou, quanto gastou e em que caixa está."
+    },
+    {
+      "dia": "sabado",
+      "data": "2026-12-26",
+      "horario": "10:15",
+      "tipo": "post novo",
+      "arte": "story-sabado-1015.png",
+      "assunto": "Toda troca mexe no estoque duas vezes",
+      "personagem": "",
+      "texto_alternativo": "Story: post novo no perfil, toda troca mexe no estoque duas vezes."
+    },
+    {
+      "dia": "sabado",
+      "data": "2026-12-26",
+      "horario": "18:00",
+      "tipo": "independente",
+      "arte": "story-sabado-1800.png",
+      "assunto": "Bastidores: a busca de produtos na prévia",
+      "personagem": "rafa",
+      "texto_alternativo": "Story de bastidores com o Rafa: na prévia do Gistro, a busca de produtos aceita marca, SKU ou código de barras."
+    },
+    {
+      "dia": "domingo",
+      "data": "2026-12-27",
+      "horario": "10:00",
+      "tipo": "independente",
+      "arte": "story-domingo-1000.png",
+      "assunto": "Mito: virou o ano, posso jogar os papéis fora",
+      "personagem": "joao",
+      "texto_alternativo": "Story mito ou verdade com o João: virou o ano, posso jogar os papéis fora. Mito."
+    },
+    {
+      "dia": "domingo",
+      "data": "2026-12-27",
+      "horario": "17:15",
+      "tipo": "post novo",
+      "arte": "story-domingo-1715.png",
+      "assunto": "A foto do seu negócio em 31/12",
+      "personagem": "",
+      "texto_alternativo": "Story: post novo no perfil, a foto do seu negócio em 31/12 em 4 números."
+    },
+    {
+      "dia": "domingo",
+      "data": "2026-12-27",
+      "horario": "19:00",
+      "tipo": "interativo",
+      "arte": "story-domingo-1900.png",
+      "assunto": "O que você quer fazer diferente em 2027?",
+      "personagem": "carlos",
+      "texto_alternativo": "Story com o Carlos: o que você quer fazer diferente em 2027? Caixa de perguntas.",
+      "figurinha": "Caixa de perguntas: O que você quer fazer diferente em 2027?",
+      "opcoes": [
+        "(resposta aberta)"
+      ]
+    }
+  ]
+}
