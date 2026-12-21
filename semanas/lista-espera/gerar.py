@@ -24,14 +24,14 @@ salvar(post(s), D + 'post-2.png')
 s = rotulo('Quem entra na lista') + pagina(3, T)
 s += titulo(84, 300, ['O que você', 'ganha'], 104, destaque=1)
 s += item(560, ['Convite para testar', 'antes do lançamento'])
-s += item(720, ['Condições para os', 'primeiros clientes'])
+s += item(720, ['Novidades do Gistro', 'em primeira mão'])
 s += item(880, ['Sua opinião ajuda a decidir', 'o que vem primeiro'])
 s += assinatura()
 salvar(post(s), D + 'post-3.png')
 # 4. Como entrar
 s = rotulo('Como entrar') + pagina(4, T)
 s += titulo(84, 300, ['Leva menos', 'de um minuto.'], 104, destaque=1)
-for i, (n, t) in enumerate([('1', ['Toque no link da bio', 'do @seugistro']), ('2', ['Preencha nome, WhatsApp', 'e cidade']), ('3', ['Pronto: avisamos você', 'pelo WhatsApp'])]):
+for i, (n, t) in enumerate([('1', ['Toque no link da bio', 'do @seugistro']), ('2', ['Preencha nome, WhatsApp', 'e um pouco do seu negócio']), ('3', ['Pronto: avisamos você', 'pelo WhatsApp'])]):
     y = 560 + i * 170
     s += f'<rect x="84" y="{y}" width="110" height="110" rx="55" fill="{LIME}"/>'
     s += f'<text x="139" y="{y+76}" text-anchor="middle" font-family="Inter Display, Inter" font-weight="700" font-size="60" fill="{INK}">{n}</text>'
@@ -46,7 +46,7 @@ salvar_story(_fim(_rot('Novidade') + titulo(84, 470, ['A lista de espera', 'do G
     + botao(84, 1120, 'Link na bio do @seugistro', 700, 38)), D + 'story-1-anuncio.png')
 salvar_story(post_novo(D + 'post-1.png', ['Como entrar na lista de espera.', 'Veja no perfil.']), D + 'story-2-post-novo.png')
 salvar_story(_fim(_rot('Lista de espera') + titulo(84, 470, ['Quem entra', 'na lista'], 92, destaque=1)
-    + item(740, ['Testa antes do', 'lançamento']) + item(900, ['Fica sabendo primeiro', 'das condições'])
+    + item(740, ['Testa antes do', 'lançamento']) + item(900, ['Recebe as novidades', 'em primeira mão'])
     + item(1060, ['Ajuda a decidir o que', 'vem primeiro'])
     + botao(84, 1260, 'Link na bio do @seugistro', 700, 38)), D + 'story-3-vantagens.png')
 print('ok')
