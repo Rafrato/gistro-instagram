@@ -50,7 +50,7 @@ salvar(post(s), D + 'seg-2.png')
 
 s = rotulo('Um só lugar') + pagina(3, N)
 s += titulo(84, 280, ['Cinco áreas.', 'Um só lugar.'], 104, destaque=1)
-areas = [('Financeiro', 'Contas a pagar e a receber', False), ('Estoque', 'Saldo, mínimo e aviso de reposição', False),
+areas = [('Financeiro', 'Contas a pagar e a receber', False), ('Estoque', 'Saldo, mínimo e aviso de estoque baixo', False),
          ('Documentos', 'Notas e comprovantes', True), ('Relatórios', 'Por categoria e por período', False),
          ('WhatsApp', 'Consultas pela conversa', True)]
 for i, (a, d, prep) in enumerate(areas):
