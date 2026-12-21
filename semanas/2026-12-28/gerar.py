@@ -139,10 +139,48 @@ salvar_story(_fim(_rot('Post novo') + titulo(84, 470, ['O que é', 'o Gistro?'],
 t, h = tela(84, 820, 912, T + 'painel-saldo-grafico.png')
 salvar_story(_fim(_rot('Você sabia?') + titulo(84, 470, ['O Gistro mostra', 'o saldo projetado.'], 84, destaque=1)
     + texto(84, 700, ['O saldo de hoje menos o que já vai vencer.'], 38, MUT) + t), D + 'story-qua.png')
-t, h = tela(84, 760, 912, T + 'painel-contas-a-receber.png')
+t, h = tela(84, 760, 912, T + 'painel-contas-a-receber-compacta.png')
 salvar_story(_fim(_rot('Contas') + titulo(84, 470, ['A pagar e a receber', 'na mesma tela.'], 80, destaque=1)
     + t + botao(84, 760 + h + 60, 'Lista de espera: link na bio', 720, 38)), D + 'story-sex.png')
 t, h = tela(84, 780, 912, T + 'painel-produto-zerado.png')
 salvar_story(_fim(_rot('Você sabia?') + titulo(84, 470, ['O Gistro calcula', 'quanto falta repor.'], 84, destaque=1)
     + t + texto(84, 780 + h + 70, ['Mínimo menos o que tem agora.'], 40, MUT)), D + 'story-sab.png')
 print('ok')
+
+# ---------- Sex 01/01: dica do Muse "O ano virou. As contas, não." (textos do Muse, arte no kit) ----------
+s = rotulo('Virada de ano') + pagina(1, 4)
+s += titulo(84, 300, ['O ano virou.', 'As contas, não.'], 104, destaque=1)
+s += texto(84, 520, ['Três conferências para começar', 'janeiro sem surpresa.'], 42, MUT)
+for i, (m, d, cheio) in enumerate([('DEZ', '31', False), ('JAN', '01', True), ('JAN', '02', False)]):
+    x = 84 + i * 300
+    s += f'<rect x="{x}" y="700" width="270" height="270" rx="28" fill="{INK if cheio else "#fff"}" stroke="{INK}" stroke-width="4"/>'
+    s += f'<text x="{x+34}" y="770" font-family="Inter" font-weight="700" font-size="34" fill="{LIME if cheio else MUT}">{m}</text>'
+    s += f'<text x="{x+30}" y="910" font-family="Inter Display, Inter" font-weight="700" font-size="120" fill="{"#fff" if cheio else INK}">{d}</text>'
+s += arraste() + assinatura()
+salvar(post(s), D + 'sex-1.png')
+
+s = rotulo('1. O que ficou') + pagina(2, 4)
+s += titulo(84, 300, ['Liste o que vence', 'nos primeiros dias.'], 88, destaque=1)
+for i, l in enumerate(['Fornecedor', 'Equipe', 'Loja']):
+    s += item(560 + i * 160, [l])
+s += texto(84, 1080, ['O que ficou de dezembro não espera', 'a loja voltar ao ritmo.'], 40, MUT)
+s += assinatura()
+salvar(post(s), D + 'sex-2.png')
+
+s = rotulo('2. O que entra') + pagina(3, 4)
+s += titulo(84, 300, ['Separe o que você', 'já tem para receber', 'do que é expectativa.'], 80, destaque=2)
+s += f'<rect x="84" y="640" width="912" height="190" rx="28" fill="{TINT}" stroke="{LIME}" stroke-width="4"/>'
+s += texto(130, 720, ['Já está marcado'], 48, INK, 700) + texto(130, 780, ['Valor e vencimento definidos.'], 36, MUT)
+s += f'<rect x="84" y="870" width="912" height="190" rx="28" fill="#fff" stroke="{INK}" stroke-width="3"/>'
+s += texto(130, 950, ['Ainda é expectativa'], 48, INK, 700) + texto(130, 1010, ['Não conte como dinheiro em caixa.'], 36, MUT)
+s += assinatura()
+salvar(post(s), D + 'sex-3.png')
+
+s = rotulo('3. Veja os dois lados') + pagina(4, 4)
+s += titulo(84, 300, ['A pagar e a receber,', 'num lugar só.'], 84, destaque=1)
+t, h = tela(84, 480, 912, T + 'painel-contas-a-receber-compacta.png', hmax=430); s += t
+s += demo(480 + h + 50)
+s += texto(84, 480 + h + 125, ['Você enxerga a semana antes', 'de ela apertar.'], 42, INK, 700)
+s += assinatura()
+salvar(post(s), D + 'sex-4.png')
+print('sex ok')
