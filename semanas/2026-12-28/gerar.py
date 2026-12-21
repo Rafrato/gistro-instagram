@@ -58,7 +58,7 @@ for i, (a, d, prep) in enumerate(areas):
     s += f'<rect x="84" y="{y}" width="912" height="108" rx="24" fill="{TINT}"/>'
     s += f'<text x="124" y="{y+50}" font-family="Inter" font-weight="700" font-size="38" fill="{INK}">{a}</text>'
     s += f'<text x="124" y="{y+88}" font-family="Inter" font-size="30" fill="{MUT}">{d}</text>'
-    if prep: s += selo(720, y + 25)
+    if prep: s += selo(680, y + 25)
 s += assinatura()
 salvar(post(s), D + 'seg-3.png')
 
